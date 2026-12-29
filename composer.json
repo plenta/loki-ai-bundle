@@ -19,7 +19,7 @@
         "php": "^8.3",
         "ext-json": "*",
         "contao/conflicts": "@dev",
-        "contao/core-bundle": "^5.3",
+        "contao/core-bundle": "^5.7",
         "doctrine/dbal": "^3.2.0",
         "mvo/contao-group-widget": "^1.5",
         "symfony/http-client": "^6.4 || ^7.4",
@@ -43,7 +43,7 @@
         "twig/twig": "^3.22"
     },
     "require-dev": {
-        "contao/manager-bundle": "^5.3",
+        "contao/manager-bundle": "^5.7",
         "friendsofphp/php-cs-fixer": "^3.2",
         "phpunit/phpunit": "^11.0",
         "plenta/contao-build-tools": "@dev"

@@ -27,7 +27,7 @@ composer require plenta/loki-ai-bundle
 ## System requirements
 
 - PHP: `^8.3`
-- Contao: `^5.3`
+- Contao: `^5.7`
 
 ## Documentation
 
